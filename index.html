@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bedah Mulut · Kuis FKG</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#076960"/><path d="M20 10C11 5 7 12 11 20C13 24 12 31 16 31C18 31 17 22 20 22S22 31 25 31C28 31 27 24 29 20C33 12 29 5 20 10Z" fill="none" stroke="white" stroke-width="2"/></svg><strong>Kuis FKG</strong><span>Latihan klinis</span></header>
+<main>
+<div class="top"><h1>Bedah Mulut</h1><div class="switch" aria-label="Soal per halaman" role="group"><button id="single">1 soal</button><button id="ten">10 soal</button></div></div>
+<div class="layout">
+<aside><div id="stats" aria-live="polite"></div><progress max="30" value="0"></progress>
+<details open id="list"><summary>Daftar soal</summary><nav aria-label="Nomor soal"></nav>
+<div class="legend"><span>Belum</span><span>Pilihan</span><span>Benar</span><span>Salah</span></div></details>
+<button id="end">Selesaikan kuis</button></aside>
+<div class="paper"><div id="range"></div><div id="quiz"></div>
+<div class="actions" id="pager"><button id="prev">← Sebelumnya</button><button class="primary" id="next"></button></div></div>
+</div>
+<footer>Latihan mandiri FKG · 30 kasus klinis</footer>
+</main>
+<dialog><h2></h2><p></p><div class="actions"><button id="cancel">Batal</button><button class="primary" id="confirm">Selesaikan</button></div></dialog>
+</body></html>
